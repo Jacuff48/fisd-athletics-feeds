@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e2526b5a-48fc-4e67-92ea-4d1d969e126a@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20261221T124500
 DTEND;TZID=America/Chicago:20261221T143000
 SUMMARY:Boys Varsity Basketball: Reedy HS vs Denton High School DHS Boys Ba
@@ -38,7 +38,7 @@ DESCRIPTION:Boys Varsity Basketball\nHome\nDistrict\nMap: https://maps.goog
 END:VEVENT
 BEGIN:VEVENT
 UID:455dcd0a-3fd9-4899-95b1-46a3d60c09be@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Boys Varsity Basketball: Reedy HS @ In n Out Allen Holiday Invitati
@@ -50,7 +50,7 @@ DESCRIPTION:Boys Varsity Basketball\nAway\nTournament\nMap: https://maps.go
 END:VEVENT
 BEGIN:VEVENT
 UID:e1d6aad8-8dab-408f-bc1e-8fcd6bc2eb06@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20261228T140000
 DTEND;TZID=America/Chicago:20261228T153000
 SUMMARY:Boys Varsity Soccer: Reedy HS @ Garland HS Garland Owls
@@ -62,7 +62,7 @@ DESCRIPTION:Boys Varsity Soccer\nAway\nTournament\nFISD Tournament (Away) -
 END:VEVENT
 BEGIN:VEVENT
 UID:0549b2e3-b857-469d-9c66-a660a7880306@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Boys Varsity Basketball: Reedy HS @ In n Out Allen Holiday Invitati
@@ -74,7 +74,7 @@ DESCRIPTION:Boys Varsity Basketball\nAway\nTournament\nMap: https://maps.go
 END:VEVENT
 BEGIN:VEVENT
 UID:e1317709-81bb-4b2b-9a49-f49893bfd6c8@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20261229T140000
 DTEND;TZID=America/Chicago:20261229T160000
 SUMMARY:Boys Varsity Soccer: Reedy HS @ Nacogdoches High School Dragons
@@ -86,7 +86,7 @@ DESCRIPTION:Boys Varsity Soccer\nAway\nTournament\nFISD Tournament (Away) -
 END:VEVENT
 BEGIN:VEVENT
 UID:612f83db-7c6f-488b-a50b-dff580c33c71@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Boys Varsity Basketball: Reedy HS @ In n Out Allen Holiday Invitati
@@ -98,7 +98,7 @@ DESCRIPTION:Boys Varsity Basketball\nAway\nTournament\nMap: https://maps.go
 END:VEVENT
 BEGIN:VEVENT
 UID:26367b2f-b2d0-4dd8-b2ea-b26c37470153@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20261230T130000
 DTEND;TZID=America/Chicago:20261230T150000
 SUMMARY:Boys Varsity Soccer: Reedy HS @ Sachse HS Sachse Mustangs
@@ -110,7 +110,7 @@ DESCRIPTION:Boys Varsity Soccer\nAway\nTournament\nFISD Tournament (Away) -
 END:VEVENT
 BEGIN:VEVENT
 UID:6780f793-eb29-4137-91d6-55e1806a8931@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270101T120000
 DTEND;TZID=America/Chicago:20270101T133000
 SUMMARY:Boys Varsity Basketball: Reedy HS @ Walnut Grove HS Varsity
@@ -123,7 +123,7 @@ DESCRIPTION:Boys Varsity Basketball\nAway\nNon - District\nMap: https://map
 END:VEVENT
 BEGIN:VEVENT
 UID:c381e2be-6042-40f6-8c57-a29293cb6b92@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270105T191500
 DTEND;TZID=America/Chicago:20270105T210000
 SUMMARY:Boys Varsity Basketball: Reedy HS @ Lone Star HS Lone Star
@@ -134,7 +134,7 @@ DESCRIPTION:Boys Varsity Basketball\nAway\nDistrict\nMap: https://maps.goog
 END:VEVENT
 BEGIN:VEVENT
 UID:494948b5-62c0-4a11-8ff5-3e176cd925e2@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270107T123000
 DTEND;TZID=America/Chicago:20270107T133000
 SUMMARY:Boys Varsity Soccer: Reedy HS @ RL Turner HS RL Turner
@@ -146,7 +146,7 @@ DESCRIPTION:Boys Varsity Soccer\nAway\nTournament\nAllen Tournament (Home)\
 END:VEVENT
 BEGIN:VEVENT
 UID:b899e0a5-5835-40f9-a42b-cdef0aefa535@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270108T191500
 DTEND;TZID=America/Chicago:20270108T210000
 SUMMARY:Boys Varsity Basketball: Reedy HS vs Ryan High School Raiders
@@ -157,7 +157,7 @@ DESCRIPTION:Boys Varsity Basketball\nHome\nDistrict\nMap: https://maps.goog
 END:VEVENT
 BEGIN:VEVENT
 UID:fa72bd8b-6c1a-429b-8a5a-c08241462122@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270108T200000
 DTEND;TZID=America/Chicago:20270108T210000
 SUMMARY:Boys Varsity Soccer: Reedy HS @ Woodrow Wilson HS
@@ -169,7 +169,7 @@ DESCRIPTION:Boys Varsity Soccer\nAway\nTournament\nAllen Tournament (Away)\
 END:VEVENT
 BEGIN:VEVENT
 UID:1987c273-6331-4a70-aa4e-117213d19e0c@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270109T140000
 DTEND;TZID=America/Chicago:20270109T150000
 SUMMARY:Boys Varsity Soccer: Reedy HS @ North Forney Falcon Soccer
@@ -181,7 +181,7 @@ DESCRIPTION:Boys Varsity Soccer\nAway\nTournament\nAllen Tournament (Home)\
 END:VEVENT
 BEGIN:VEVENT
 UID:f610b082-6735-4b74-aef4-c67605e985c5@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270112T191500
 DTEND;TZID=America/Chicago:20270112T210000
 SUMMARY:Boys Varsity Basketball: Reedy HS @ Richland HS Varsity
@@ -193,7 +193,7 @@ DESCRIPTION:Boys Varsity Basketball\nAway\nDistrict\nMap: https://maps.goog
 END:VEVENT
 BEGIN:VEVENT
 UID:6a3c768d-6e4d-4372-aaad-760102eccefe@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270114T164500
 DTEND;TZID=America/Chicago:20270114T180000
 SUMMARY:Boys Varsity Soccer: Reedy HS @ Summit High School Jaguars
@@ -205,7 +205,7 @@ DESCRIPTION:Boys Varsity Soccer\nAway\nTournament\nMustang Cup Tournament (
 END:VEVENT
 BEGIN:VEVENT
 UID:9d8480a8-b130-45f6-a760-7841a33bdafa@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270115T164500
 DTEND;TZID=America/Chicago:20270115T180000
 SUMMARY:Boys Varsity Soccer: Reedy HS @ Little Elm High School Lobos
@@ -218,7 +218,7 @@ DESCRIPTION:Boys Varsity Soccer\nAway\nTournament\nMustang Cup Tournament (
 END:VEVENT
 BEGIN:VEVENT
 UID:d4b508eb-2306-4bb5-b618-268e449c2fa4@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270116T113000
 DTEND;TZID=America/Chicago:20270116T120000
 SUMMARY:Boys Varsity Soccer: Reedy HS @ Flower Mound HS Flower Mound
@@ -230,7 +230,7 @@ DESCRIPTION:Boys Varsity Soccer\nAway\nTournament\nMustang Cup Tournament (
 END:VEVENT
 BEGIN:VEVENT
 UID:5f2b6c6d-b377-4801-9f7a-ea933747ea59@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270119T191500
 DTEND;TZID=America/Chicago:20270119T210000
 SUMMARY:Boys Varsity Basketball: Reedy HS @ Panther Creek HS Panther Creek
@@ -241,7 +241,7 @@ DESCRIPTION:Boys Varsity Basketball\nAway\nDistrict\nMap: https://maps.goog
 END:VEVENT
 BEGIN:VEVENT
 UID:c4fb32a8-6dd2-496b-809b-2deaa2f79950@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270122T191500
 DTEND;TZID=America/Chicago:20270122T210000
 SUMMARY:Boys Varsity Basketball: Reedy HS vs The Colony HS TC Varsity
@@ -252,7 +252,7 @@ DESCRIPTION:Boys Varsity Basketball\nHome\nDistrict\nMap: https://maps.goog
 END:VEVENT
 BEGIN:VEVENT
 UID:3d5fdce3-9b58-4e9c-833a-d6d0539ee071@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270126T191500
 DTEND;TZID=America/Chicago:20270126T210000
 SUMMARY:Boys Varsity Basketball: Reedy HS @ Denton High School DHS Boys Bas
@@ -264,7 +264,7 @@ DESCRIPTION:Boys Varsity Basketball\nAway\nDistrict\nMap: https://maps.goog
 END:VEVENT
 BEGIN:VEVENT
 UID:a1fe90bd-6260-45e9-be3b-0df000b431ed@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270126T193000
 DTEND;TZID=America/Chicago:20270126T210000
 SUMMARY:Boys Varsity Soccer: Reedy HS @ Panther Creek HS Panther Creek
@@ -275,7 +275,7 @@ DESCRIPTION:Boys Varsity Soccer\nAway\nDistrict\nMap: https://maps.google.c
 END:VEVENT
 BEGIN:VEVENT
 UID:219636a2-8879-481e-8c92-3f1a8b3a33ba@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270129T191500
 DTEND;TZID=America/Chicago:20270129T210000
 SUMMARY:Boys Varsity Basketball: Reedy HS vs Lone Star HS Lone Star
@@ -286,7 +286,7 @@ DESCRIPTION:Boys Varsity Basketball\nHome\nDistrict\nMap: https://maps.goog
 END:VEVENT
 BEGIN:VEVENT
 UID:7ab6d3b0-f0e4-475c-870c-bcc50a7b5d1c@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270129T191500
 DTEND;TZID=America/Chicago:20270129T204500
 SUMMARY:Boys Varsity Soccer: Reedy HS vs The Colony HS The Colony
@@ -298,7 +298,7 @@ DESCRIPTION:Boys Varsity Soccer\nHome\nDistrict\nMap: https://maps.google.c
 END:VEVENT
 BEGIN:VEVENT
 UID:22cdf981-03c4-4d3b-aad2-96e7c886707e@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270202T191500
 DTEND;TZID=America/Chicago:20270202T210000
 SUMMARY:Boys Varsity Basketball: Reedy HS @ Ryan High School Raiders
@@ -309,7 +309,7 @@ DESCRIPTION:Boys Varsity Basketball\nAway\nDistrict\nMap: https://maps.goog
 END:VEVENT
 BEGIN:VEVENT
 UID:4723c22c-d817-45e1-81e6-2f057d8c0fff@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270202T193000
 DTEND;TZID=America/Chicago:20270202T210000
 SUMMARY:Boys Varsity Soccer: Reedy HS @ Denton High School DHS Boys Soccer
@@ -320,7 +320,7 @@ DESCRIPTION:Boys Varsity Soccer\nAway\nDistrict\nMap: https://maps.google.c
 END:VEVENT
 BEGIN:VEVENT
 UID:aa26cc71-7c2e-4511-be80-4a587f9ddffb@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270205T191500
 DTEND;TZID=America/Chicago:20270205T210000
 SUMMARY:Boys Varsity Basketball: Reedy HS vs Richland HS Varsity
@@ -331,7 +331,7 @@ DESCRIPTION:Boys Varsity Basketball\nHome\nDistrict\nMap: https://maps.goog
 END:VEVENT
 BEGIN:VEVENT
 UID:0745e57e-b990-4d1b-80ef-da373015c998@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270205T193000
 DTEND;TZID=America/Chicago:20270205T210000
 SUMMARY:Boys Varsity Soccer: Reedy HS vs Lone Star HS Lone Star
@@ -343,7 +343,7 @@ DESCRIPTION:Boys Varsity Soccer\nHome\nDistrict\nMap: https://maps.google.c
 END:VEVENT
 BEGIN:VEVENT
 UID:a6b703a8-e217-43a6-ac47-5cbd9254bc25@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270206T110000
 DTEND;TZID=America/Chicago:20270206T140000
 SUMMARY:Boys Varsity Baseball: Reedy HS @ Hebron High School Hebron Varsity
@@ -354,7 +354,7 @@ DESCRIPTION:Boys Varsity Baseball\nAway\nScrimmage\nMap: https://maps.googl
 END:VEVENT
 BEGIN:VEVENT
 UID:53718b20-3635-4a6a-9af4-8b225cfe9d36@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270209T160000
 DTEND;TZID=America/Chicago:20270209T190000
 SUMMARY:Boys Varsity Baseball: Reedy HS @ Celina High School Bobcats
@@ -365,7 +365,7 @@ DESCRIPTION:Boys Varsity Baseball\nAway\nScrimmage\nMap: https://maps.googl
 END:VEVENT
 BEGIN:VEVENT
 UID:56d9030f-e92f-4b96-9d30-ba692b3f2515@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270209T193000
 DTEND;TZID=America/Chicago:20270209T210000
 SUMMARY:Boys Varsity Soccer: Reedy HS @ Ryan High School Raiders
@@ -376,7 +376,7 @@ DESCRIPTION:Boys Varsity Soccer\nAway\nDistrict\nMap: https://maps.google.c
 END:VEVENT
 BEGIN:VEVENT
 UID:6e50caec-3179-4814-be19-878fe382cb0e@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270212T140000
 DTEND;TZID=America/Chicago:20270212T160000
 SUMMARY:Boys Varsity Baseball: Reedy HS vs Liberty HS Liberty
@@ -387,7 +387,7 @@ DESCRIPTION:Boys Varsity Baseball\nHome\nScrimmage\nMap: https://maps.googl
 END:VEVENT
 BEGIN:VEVENT
 UID:7a4de8c5-1ad7-49a8-8bf2-f8c85297e82b@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270212T160000
 DTEND;TZID=America/Chicago:20270212T190000
 SUMMARY:Boys Varsity Baseball: Reedy HS vs McKinney High School Lions
@@ -398,7 +398,7 @@ DESCRIPTION:Boys Varsity Baseball\nHome\nScrimmage\nMap: https://maps.googl
 END:VEVENT
 BEGIN:VEVENT
 UID:37b0339e-1791-4579-b1a6-96a45c8fca54@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270212T191500
 DTEND;TZID=America/Chicago:20270212T210000
 SUMMARY:Boys Varsity Basketball: Reedy HS vs Panther Creek HS Panther Creek
@@ -409,7 +409,7 @@ DESCRIPTION:Boys Varsity Basketball\nHome\nDistrict\nMap: https://maps.goog
 END:VEVENT
 BEGIN:VEVENT
 UID:d39319eb-1184-42c4-916e-456608e9f2ef@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270212T193000
 DTEND;TZID=America/Chicago:20270212T210000
 SUMMARY:Boys Varsity Soccer: Reedy HS vs Richland HS Varsity
@@ -421,7 +421,7 @@ DESCRIPTION:Boys Varsity Soccer\nHome\nDistrict\nMap: https://maps.google.c
 END:VEVENT
 BEGIN:VEVENT
 UID:29864a35-db3b-478f-862a-73b9985553f3@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270215T100000
 DTEND;TZID=America/Chicago:20270215T130000
 SUMMARY:Boys Varsity Baseball: Reedy HS @ Liberty HS Liberty
@@ -432,7 +432,7 @@ DESCRIPTION:Boys Varsity Baseball\nAway\nScrimmage\nMap: https://maps.googl
 END:VEVENT
 BEGIN:VEVENT
 UID:1c81a926-dc8a-487c-939a-4bdf185f7c7b@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270219T160000
 DTEND;TZID=America/Chicago:20270219T190000
 SUMMARY:Boys Varsity Baseball: Reedy HS vs Rock Hill HS Varsity Baseball
@@ -443,7 +443,7 @@ DESCRIPTION:Boys Varsity Baseball\nHome\nScrimmage\nMap: https://maps.googl
 END:VEVENT
 BEGIN:VEVENT
 UID:a80c24e5-5478-458e-8527-30216be619f3@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270219T193000
 DTEND;TZID=America/Chicago:20270219T210000
 SUMMARY:Boys Varsity Soccer: Reedy HS vs Panther Creek HS Panther Creek
@@ -455,7 +455,7 @@ DESCRIPTION:Boys Varsity Soccer\nHome\nDistrict\nMap: https://maps.google.c
 END:VEVENT
 BEGIN:VEVENT
 UID:d6366c8a-ac1a-4d15-85b6-439c4421a8db@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270223T191500
 DTEND;TZID=America/Chicago:20270223T204500
 SUMMARY:Boys Varsity Soccer: Reedy HS @ The Colony HS The Colony
@@ -467,7 +467,7 @@ DESCRIPTION:Boys Varsity Soccer\nAway\nDistrict\nMap: https://maps.google.c
 END:VEVENT
 BEGIN:VEVENT
 UID:47361a7e-075c-48bf-86c8-7a527149cac4@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270225T150000
 DTEND;TZID=America/Chicago:20270225T170000
 SUMMARY:Boys Varsity Baseball: Reedy HS @ Frisco Memorial HS
@@ -478,7 +478,7 @@ DESCRIPTION:Boys Varsity Baseball\nAway\nTournament\nMap: https://maps.goog
 END:VEVENT
 BEGIN:VEVENT
 UID:afa1d512-1d7a-4e20-a510-e4ec9524f229@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270225T173000
 DTEND;TZID=America/Chicago:20270225T193000
 SUMMARY:Boys Varsity Baseball: Reedy HS @ Hebron High School Hebron Varsity
@@ -489,7 +489,7 @@ DESCRIPTION:Boys Varsity Baseball\nAway\nTournament\nMap: https://maps.goog
 END:VEVENT
 BEGIN:VEVENT
 UID:c23e40e8-6fd4-4c8e-86f1-f62c1700fa9c@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270226T100000
 DTEND;TZID=America/Chicago:20270226T120000
 SUMMARY:Boys Varsity Baseball: Reedy HS @ Marcus High School Marcus
@@ -501,7 +501,7 @@ DESCRIPTION:Boys Varsity Baseball\nAway\nTournament\n2800 Dixon Lane\, Flow
 END:VEVENT
 BEGIN:VEVENT
 UID:38fcfc86-298a-4831-a50e-f015ff383dc1@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270226T123000
 DTEND;TZID=America/Chicago:20270226T143000
 SUMMARY:Boys Varsity Baseball: Reedy HS @ Eagle Mountain High School EMHS B
@@ -514,7 +514,7 @@ DESCRIPTION:Boys Varsity Baseball\nAway\nTournament\n2800 Dixon Lane\, Flow
 END:VEVENT
 BEGIN:VEVENT
 UID:71b04498-ee63-4df1-9840-5d805e6829ef@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270226T193000
 DTEND;TZID=America/Chicago:20270226T210000
 SUMMARY:Boys Varsity Soccer: Reedy HS vs Denton High School DHS Boys Soccer
@@ -526,7 +526,7 @@ DESCRIPTION:Boys Varsity Soccer\nHome\nDistrict\nMap: https://maps.google.c
 END:VEVENT
 BEGIN:VEVENT
 UID:c74b166e-31ad-44b5-a97d-89d1870a0f9b@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270227T100000
 DTEND;TZID=America/Chicago:20270227T120000
 SUMMARY:Boys Varsity Baseball: Reedy HS @ Lamar High School Lamar
@@ -537,7 +537,7 @@ DESCRIPTION:Boys Varsity Baseball\nAway\nTournament\nMap: https://maps.goog
 END:VEVENT
 BEGIN:VEVENT
 UID:b53dc3cc-64d9-4c8d-b7f1-97994c4ceabf@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270302T193000
 DTEND;TZID=America/Chicago:20270302T210000
 SUMMARY:Boys Varsity Soccer: Reedy HS @ Lone Star HS Lone Star
@@ -548,7 +548,7 @@ DESCRIPTION:Boys Varsity Soccer\nAway\nDistrict\nMap: https://maps.google.c
 END:VEVENT
 BEGIN:VEVENT
 UID:fc5a76c2-9a68-4f7f-9658-3310a40fff3d@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270304T100000
 DTEND;TZID=America/Chicago:20270304T120000
 SUMMARY:Boys Varsity Baseball: Reedy HS @ Sherman High School Bearcats - Va
@@ -560,7 +560,7 @@ DESCRIPTION:Boys Varsity Baseball\nAway\nTournament\nMap: https://maps.goog
 END:VEVENT
 BEGIN:VEVENT
 UID:c25d894b-4d5c-4964-9766-5b530ab7eec8@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270304T123000
 DTEND;TZID=America/Chicago:20270304T143000
 SUMMARY:Boys Varsity Baseball: Reedy HS @ Liberty HS Liberty
@@ -571,7 +571,7 @@ DESCRIPTION:Boys Varsity Baseball\nAway\nTournament\nMap: https://maps.goog
 END:VEVENT
 BEGIN:VEVENT
 UID:a6eb3d8d-c0fe-4fd9-a06e-15fc4a14dc02@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270305T100000
 DTEND;TZID=America/Chicago:20270305T120000
 SUMMARY:Boys Varsity Baseball: Reedy HS @ McKinney High School Lions
@@ -583,7 +583,7 @@ DESCRIPTION:Boys Varsity Baseball\nAway\nTournament\nMap: https://maps.goog
 END:VEVENT
 BEGIN:VEVENT
 UID:dc5e62c0-d10b-4915-9c81-d049aa50be4d@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270305T123000
 DTEND;TZID=America/Chicago:20270305T143000
 SUMMARY:Boys Varsity Baseball: Reedy HS @ North Forney Falcon Baseball
@@ -595,7 +595,7 @@ DESCRIPTION:Boys Varsity Baseball\nAway\nTournament\nMap: https://maps.goog
 END:VEVENT
 BEGIN:VEVENT
 UID:dcc3b573-b8c3-4562-83ba-64be288a72d0@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270305T193000
 DTEND;TZID=America/Chicago:20270305T210000
 SUMMARY:Boys Varsity Soccer: Reedy HS vs Ryan High School Raiders
@@ -607,7 +607,7 @@ DESCRIPTION:Boys Varsity Soccer\nHome\nDistrict\nMap: https://maps.google.c
 END:VEVENT
 BEGIN:VEVENT
 UID:6ed99ca8-e950-4a98-be42-2085f2e09c48@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270306T150000
 DTEND;TZID=America/Chicago:20270306T170000
 SUMMARY:Boys Varsity Baseball: Reedy HS @ Timber Creek High School TCHS Fal
@@ -619,7 +619,7 @@ DESCRIPTION:Boys Varsity Baseball\nAway\nTournament\nMap: https://maps.goog
 END:VEVENT
 BEGIN:VEVENT
 UID:e70c8465-3e5e-4875-a7c9-39f4015f5e76@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270309T193000
 DTEND;TZID=America/Chicago:20270309T210000
 SUMMARY:Boys Varsity Soccer: Reedy HS @ Richland HS Varsity
@@ -631,7 +631,7 @@ DESCRIPTION:Boys Varsity Soccer\nAway\nDistrict\nMap: https://maps.google.c
 END:VEVENT
 BEGIN:VEVENT
 UID:3e47bb33-1c0b-4b2c-a100-5460b8212956@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270311T100000
 DTEND;TZID=America/Chicago:20270311T120000
 SUMMARY:Boys Varsity Baseball: Reedy HS vs Rock Hill HS Varsity Baseball
@@ -642,7 +642,7 @@ DESCRIPTION:Boys Varsity Baseball\nHome\nTournament\nMap: https://maps.goog
 END:VEVENT
 BEGIN:VEVENT
 UID:e5374a09-f3ce-4d83-b343-a703e8dd7660@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270312T100000
 DTEND;TZID=America/Chicago:20270312T120000
 SUMMARY:Boys Varsity Baseball: Reedy HS vs North Lamar High School Panthers
@@ -653,7 +653,7 @@ DESCRIPTION:Boys Varsity Baseball\nHome\nTournament\nMap: https://maps.goog
 END:VEVENT
 BEGIN:VEVENT
 UID:27278fdb-28ad-472a-bf15-129d72e608fe@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270312T122000
 DTEND;TZID=America/Chicago:20270312T142000
 SUMMARY:Boys Varsity Baseball: Reedy HS vs Plano Senior High School Plano S
@@ -665,7 +665,7 @@ DESCRIPTION:Boys Varsity Baseball\nHome\nTournament\nMap: https://maps.goog
 END:VEVENT
 BEGIN:VEVENT
 UID:f795afa4-8d4c-4427-81c8-ed7e6321f0c0@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270313T112000
 DTEND;TZID=America/Chicago:20270313T132000
 SUMMARY:Boys Varsity Baseball: Reedy HS vs Jesuit College Preparatory Schoo
@@ -677,7 +677,7 @@ DESCRIPTION:Boys Varsity Baseball\nHome\nTournament\nMap: https://maps.goog
 END:VEVENT
 BEGIN:VEVENT
 UID:3ccf3c08-3086-4f31-b6b0-f210f6094f2b@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270313T134000
 DTEND;TZID=America/Chicago:20270313T154000
 SUMMARY:Boys Varsity Baseball: Reedy HS vs Lakeview Centennial HS Patriots
@@ -688,7 +688,7 @@ DESCRIPTION:Boys Varsity Baseball\nHome\nTournament\nMap: https://maps.goog
 END:VEVENT
 BEGIN:VEVENT
 UID:033de41b-0633-48fc-b019-b4711ad76627@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270317T120000
 DTEND;TZID=America/Chicago:20270317T140000
 SUMMARY:Boys Varsity Baseball: Reedy HS @ Brewer HS Brewer BSB
@@ -700,7 +700,7 @@ DESCRIPTION:Boys Varsity Baseball\nAway\nExhibition\nMap: https://maps.goog
 END:VEVENT
 BEGIN:VEVENT
 UID:863b6945-cd3e-4132-8800-97f094803689@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270319T120000
 DTEND;TZID=America/Chicago:20270319T140000
 SUMMARY:Boys Varsity Baseball: Reedy HS vs Brewer HS Brewer BSB
@@ -711,7 +711,7 @@ DESCRIPTION:Boys Varsity Baseball\nHome\nExhibition\nMap: https://maps.goog
 END:VEVENT
 BEGIN:VEVENT
 UID:9d45839e-76f9-4f00-8d1f-6bc8a5cd9fd2@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270320T120000
 DTEND;TZID=America/Chicago:20270320T140000
 SUMMARY:Boys Varsity Baseball: Reedy HS vs Brewer HS Brewer BSB
@@ -722,7 +722,7 @@ DESCRIPTION:Boys Varsity Baseball\nHome\nExhibition\nMap: https://maps.goog
 END:VEVENT
 BEGIN:VEVENT
 UID:36435b60-bcd4-438b-b22f-43a0e83ab22b@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270323T193000
 DTEND;TZID=America/Chicago:20270323T213000
 SUMMARY:Boys Varsity Baseball: Reedy HS @ Panther Creek HS PCHS-Varsity
@@ -733,7 +733,7 @@ DESCRIPTION:Boys Varsity Baseball\nAway\nDistrict\nMap: https://maps.google
 END:VEVENT
 BEGIN:VEVENT
 UID:0a6b6c87-542b-440f-bf11-60d667039454@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270325T193000
 DTEND;TZID=America/Chicago:20270325T213000
 SUMMARY:Boys Varsity Baseball: Reedy HS vs Panther Creek HS PCHS-Varsity
@@ -744,7 +744,7 @@ DESCRIPTION:Boys Varsity Baseball\nHome\nDistrict\nMap: https://maps.google
 END:VEVENT
 BEGIN:VEVENT
 UID:4f90fca5-e092-48ac-a743-0ff6e7474b54@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270330T193000
 DTEND;TZID=America/Chicago:20270330T213000
 SUMMARY:Boys Varsity Baseball: Reedy HS @ The Colony HS TCHS Varsity
@@ -755,7 +755,7 @@ DESCRIPTION:Boys Varsity Baseball\nAway\nDistrict\nMap: https://maps.google
 END:VEVENT
 BEGIN:VEVENT
 UID:4e4876fb-9cc9-4530-879b-f223391148d2@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270402T193000
 DTEND;TZID=America/Chicago:20270402T213000
 SUMMARY:Boys Varsity Baseball: Reedy HS vs The Colony HS TCHS Varsity
@@ -766,7 +766,7 @@ DESCRIPTION:Boys Varsity Baseball\nHome\nDistrict\nMap: https://maps.google
 END:VEVENT
 BEGIN:VEVENT
 UID:c12cc6a4-b2cd-4c96-8993-2fa530067acf@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270403T120500
 DTEND;TZID=America/Chicago:20270403T140500
 SUMMARY:Boys Varsity Baseball: Reedy HS @ Liberty HS Liberty
@@ -777,7 +777,7 @@ DESCRIPTION:Boys Varsity Baseball\nAway\nExhibition\nMap: https://maps.goog
 END:VEVENT
 BEGIN:VEVENT
 UID:6a60a90d-459d-466a-8eed-25339b2ce8c3@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270406T193000
 DTEND;TZID=America/Chicago:20270406T213000
 SUMMARY:Boys Varsity Baseball: Reedy HS @ Denton High School DHS Baseball
@@ -788,7 +788,7 @@ DESCRIPTION:Boys Varsity Baseball\nAway\nDistrict\nMap: https://maps.google
 END:VEVENT
 BEGIN:VEVENT
 UID:bcc85346-67e4-41e6-930a-e93bf602642d@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270409T193000
 DTEND;TZID=America/Chicago:20270409T213000
 SUMMARY:Boys Varsity Baseball: Reedy HS vs Denton High School DHS Baseball
@@ -799,7 +799,7 @@ DESCRIPTION:Boys Varsity Baseball\nHome\nDistrict\nMap: https://maps.google
 END:VEVENT
 BEGIN:VEVENT
 UID:bcec9219-59f3-4940-9f1f-80d734cd5dff@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270413T193000
 DTEND;TZID=America/Chicago:20270413T213000
 SUMMARY:Boys Varsity Baseball: Reedy HS vs Lone Star HS Lone Star
@@ -810,7 +810,7 @@ DESCRIPTION:Boys Varsity Baseball\nHome\nDistrict\nMap: https://maps.google
 END:VEVENT
 BEGIN:VEVENT
 UID:e3df5b55-2714-44a1-bd4f-e99481d6359c@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270416T193000
 DTEND;TZID=America/Chicago:20270416T213000
 SUMMARY:Boys Varsity Baseball: Reedy HS @ Lone Star HS Lone Star
@@ -821,7 +821,7 @@ DESCRIPTION:Boys Varsity Baseball\nAway\nDistrict\nMap: https://maps.google
 END:VEVENT
 BEGIN:VEVENT
 UID:ed03fece-aa9e-40ba-bc52-7528f25f8968@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270420T193000
 DTEND;TZID=America/Chicago:20270420T213000
 SUMMARY:Boys Varsity Baseball: Reedy HS vs Ryan High School Raiders
@@ -832,7 +832,7 @@ DESCRIPTION:Boys Varsity Baseball\nHome\nDistrict\nMap: https://maps.google
 END:VEVENT
 BEGIN:VEVENT
 UID:dbad14f4-57eb-49b8-8e47-780dd963fe4f@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270423T193000
 DTEND;TZID=America/Chicago:20270423T213000
 SUMMARY:Boys Varsity Baseball: Reedy HS @ Ryan High School Raiders
@@ -843,7 +843,7 @@ DESCRIPTION:Boys Varsity Baseball\nAway\nDistrict\nMap: https://maps.google
 END:VEVENT
 BEGIN:VEVENT
 UID:57a9a664-ca3e-47a3-8568-13da79c1e1c1@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270424T130000
 DTEND;TZID=America/Chicago:20270424T150000
 SUMMARY:Boys Varsity Baseball: Reedy HS vs Liberty HS Liberty
@@ -855,7 +855,7 @@ DESCRIPTION:Boys Varsity Baseball\nHome\nExhibition\nSenior Day\nMap: https
 END:VEVENT
 BEGIN:VEVENT
 UID:ae05575a-1b58-4ad9-8565-6f56e138b819@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270427T193000
 DTEND;TZID=America/Chicago:20270427T213000
 SUMMARY:Boys Varsity Baseball: Reedy HS vs Richland HS Varsity
@@ -867,7 +867,7 @@ DESCRIPTION:Boys Varsity Baseball\nHome\nDistrict\nTeacher Appreciation\nMa
 END:VEVENT
 BEGIN:VEVENT
 UID:f98c3c96-8ca1-4847-a983-92b1891dbca7@fisd-athletics
-DTSTAMP:20261219T122420Z
+DTSTAMP:20261219T212604Z
 DTSTART;TZID=America/Chicago:20270430T193000
 DTEND;TZID=America/Chicago:20270430T213000
 SUMMARY:Boys Varsity Baseball: Reedy HS @ Richland HS Varsity
